@@ -1,0 +1,9 @@
+name: GitHub Actions Demo
+run-name: GitHub Actions Ev Demo
+on: [push]
+jobs:
+  Explore-GitHub-Actions:
+    runs-on: ubuntu-latest
+    steps:
+      - name: List the ENV
+      - run: prientenv
