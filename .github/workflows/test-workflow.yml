@@ -5,5 +5,7 @@ jobs:
   Explore-GitHub-Actions:
     runs-on: ubuntu-latest
     steps:
-      - name: List the ENV
+      - name: List the All ENV
         run: printenv
+      - name: Print the JAVA 11 Path
+        run: ${{ JAVA_HOME_11_X64 }}
