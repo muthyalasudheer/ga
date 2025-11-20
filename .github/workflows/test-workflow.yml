@@ -10,5 +10,7 @@ jobs:
       - name: Access Event Name 
         run: echo "This event That trigger this work flow ${{ github.event_name }}"
       - name: Access Event Path  
-        run: echo "This event That trigger this workflow ${{ github.event_path }}"
+        run: |
+          echo "This event That trigger this workflow ${{ github.event_path }}"
+          echo "Print the Name of the Branch ${{ github.ref_name }}"
       
